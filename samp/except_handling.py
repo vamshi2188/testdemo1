@@ -26,7 +26,7 @@ else:
 ##################################################
 try:
     file = open("sample.txt", "w")
-    file.write("Hello World")
+    file.write("Hello World!. How are you")
 except IOError:
     print("File operation failed.")
 finally:

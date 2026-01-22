@@ -39,7 +39,7 @@ class MathUtils:
     @staticmethod
     def factorial(n: int) -> int:
         """
-        Calculate factorial of n.
+        Calculate factorial of n. Examples....
         
         Args:
             n: Non-negative integer
